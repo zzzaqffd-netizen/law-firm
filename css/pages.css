@@ -1,0 +1,289 @@
+/* Page Hero */
+.page-hero {
+    padding-top: 160px;
+    padding-bottom: var(--space-16);
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.hero-home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+    background: var(--primary-dark);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-home::after {
+    content: '';
+    position: absolute;
+    top: 0; right: 0; bottom: 0; width: 50%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.03));
+    z-index: 0;
+}
+
+.hero-home-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-home-title {
+    font-size: var(--font-size-5xl);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: var(--space-6);
+    color: white;
+}
+
+.hero-home-subtitle {
+    font-size: var(--font-size-xl);
+    color: rgba(255,255,255,0.8);
+    margin-bottom: var(--space-8);
+    font-weight: 300;
+}
+
+.hero-actions {
+    display: flex;
+    gap: var(--space-4);
+}
+
+/* Practice Areas Grid */
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-6);
+}
+
+.practice-card {
+    background: var(--bg-card);
+    padding: var(--space-8);
+    border: 1px solid var(--border-color);
+    border-top: 3px solid transparent;
+    transition: all var(--transition-base);
+    height: 100%;
+}
+
+.practice-card:hover {
+    border-top-color: var(--secondary);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-5px);
+}
+
+.practice-icon {
+    font-size: 32px;
+    color: var(--secondary);
+    margin-bottom: var(--space-4);
+}
+
+.practice-card h3 {
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--space-3);
+}
+
+.practice-card p {
+    color: var(--text-secondary);
+    margin-bottom: var(--space-6);
+    font-size: var(--font-size-sm);
+}
+
+.practice-link {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.practice-card:hover .practice-link {
+    color: var(--secondary);
+}
+
+/* Attorneys Grid */
+.attorney-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-8);
+}
+
+.attorney-card {
+    text-align: center;
+}
+
+.attorney-photo {
+    width: 100%;
+    aspect-ratio: 3/4;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    margin-bottom: var(--space-4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+}
+
+.attorney-name {
+    font-family: var(--font-serif);
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--space-1);
+}
+
+.attorney-role {
+    color: var(--secondary);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Testimonials */
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-6);
+}
+
+.testimonial-card {
+    background: var(--bg-card);
+    padding: var(--space-8);
+    border: 1px solid var(--border-color);
+    position: relative;
+}
+
+.testimonial-quote {
+    font-family: var(--font-serif);
+    font-size: var(--font-size-lg);
+    font-style: italic;
+    color: var(--text-main);
+    margin-bottom: var(--space-6);
+    position: relative;
+    z-index: 1;
+}
+
+.testimonial-card::before {
+    content: '"';
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-family: var(--font-serif);
+    font-size: 120px;
+    color: var(--bg-main);
+    z-index: 0;
+    line-height: 1;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Stats */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-6);
+    text-align: center;
+}
+
+.stat-val {
+    font-family: var(--font-serif);
+    font-size: var(--font-size-4xl);
+    color: var(--secondary);
+    margin-bottom: var(--space-2);
+}
+
+.stat-label {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.7);
+}
+
+/* Case Results */
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-6) 0;
+    border-bottom: 1px solid var(--border-color);
+}
+.result-row:first-child { border-top: 1px solid var(--border-color); }
+
+.result-amount {
+    font-family: var(--font-serif);
+    font-size: var(--font-size-2xl);
+    color: var(--secondary);
+    font-weight: 700;
+    width: 150px;
+}
+
+.result-desc {
+    flex-grow: 1;
+    padding: 0 var(--space-6);
+}
+
+.result-category {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Sidebar Layout */
+.page-with-sidebar {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: var(--space-12);
+}
+
+.sidebar-menu {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+}
+
+.sidebar-menu-title {
+    padding: var(--space-4) var(--space-6);
+    background: var(--primary-dark);
+    color: white;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sidebar-link {
+    display: block;
+    padding: var(--space-4) var(--space-6);
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    font-weight: 500;
+    transition: all var(--transition-fast);
+}
+.sidebar-link:last-child { border-bottom: none; }
+.sidebar-link:hover, .sidebar-link.active {
+    background: var(--bg-main);
+    color: var(--primary);
+    border-left: 3px solid var(--secondary);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .page-with-sidebar { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+    .hero-home-title { font-size: var(--font-size-4xl); }
+    .hero-actions { flex-direction: column; }
+    .stats-grid { grid-template-columns: 1fr 1fr; gap: var(--space-8); }
+    .result-row { flex-direction: column; align-items: flex-start; gap: var(--space-2); }
+    .result-desc { padding: 0; }
+}
